@@ -3,6 +3,7 @@
 ## Currently Reading
 
 - Outlive (audiobook)
+- https://karpathy.ai/zero-to-hero.html
 
 ---
 
