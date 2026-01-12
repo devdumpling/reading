@@ -114,6 +114,9 @@
 
 ---
 
+https://karpathy.ai/zero-to-hero.html
+
+
 ## Completed
 
 *Nothing yet*
